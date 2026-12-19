@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WORLD SHOP | تسوّق العالم في مكان واحد</title>
+<style>
+:root{--navy:#10243a;--blue:#1769aa;--gold:#e5ad42;--ink:#172536;--muted:#687789;--bg:#f4f7fb;--line:#e5eaf0;--white:#fff}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+a{color:inherit;text-decoration:none}.top{background:var(--navy);color:#fff;padding:9px 5%;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.header{background:#fff;padding:16px 5%;display:flex;align-items:center;gap:22px;box-shadow:0 2px 12px #10243a0b;position:sticky;top:0;z-index:5}.logo{font-size:25px;font-weight:900;letter-spacing:.4px;color:var(--navy);white-space:nowrap}.logo span{color:var(--gold)}.search{display:flex;flex:1;min-width:160px;border:2px solid var(--blue);border-radius:10px;overflow:hidden;background:#fff}.search input{border:0;outline:0;padding:12px;width:100%;font-size:14px}.search button{border:0;background:var(--blue);color:#fff;padding:0 20px;font-weight:bold;cursor:pointer}.head-actions{display:flex;gap:15px;align-items:center;font-size:14px;white-space:nowrap}.cart{background:#eef5fc;border-radius:9px;padding:10px 13px;font-weight:bold}.nav{background:#fff;border-top:1px solid var(--line);padding:11px 5%;display:flex;gap:24px;overflow:auto;white-space:nowrap;font-size:14px;color:#415267}.nav a:hover{color:var(--blue)}main{max-width:1200px;margin:auto;padding:24px 20px}.hero{background:linear-gradient(115deg,#10243a,#1769aa);color:#fff;border-radius:18px;padding:36px 34px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;align-items:center;overflow:hidden}.hero h1{font-size:clamp(26px,4vw,42px);margin:0 0 12px}.hero p{line-height:1.9;color:#e5eef8;max-width:560px}.hero .cta{display:inline-block;background:var(--gold);color:#172536;padding:12px 20px;border-radius:9px;font-weight:bold;margin-top:8px}.hero-art{font-size:100px;text-align:center;filter:drop-shadow(0 12px 10px #00152c66)}.section-head{display:flex;justify-content:space-between;align-items:center;margin:30px 0 15px}.section-head h2{font-size:21px;margin:0}.section-head small{color:var(--muted)}.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.cat{background:#fff;border:1px solid var(--line);border-radius:13px;padding:17px 8px;text-align:center;font-weight:bold}.cat b{display:block;font-size:29px;margin-bottom:8px}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.product{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;transition:.2s}.product:hover{transform:translateY(-3px);box-shadow:0 8px 22px #10243a12}.photo{height:160px;background:linear-gradient(135deg,#e9f1f9,#f9fbfd);display:grid;place-items:center;font-size:70px}.details{padding:14px}.details h3{font-size:15px;margin:0 0 8px}.price{font-size:19px;font-weight:900;color:var(--blue)}.old{font-size:12px;color:#8a96a4;text-decoration:line-through;margin-right:6px}.rating{font-size:12px;color:#bd8420;margin:8px 0}.add{width:100%;border:0;border-radius:8px;padding:10px;background:var(--navy);color:white;font-weight:bold;cursor:pointer}.add:hover{background:var(--blue)}.notice{margin:24px 0;padding:14px 17px;border:1px dashed #b7c9dc;background:#eef5fc;border-radius:10px;color:#40566d;font-size:13px;line-height:1.8}.footer{background:var(--navy);color:#dbe6f0;padding:28px 5%;margin-top:35px}.footer strong{color:#fff}.footer p{font-size:13px;line-height:1.8}.empty{display:none;text-align:center;padding:25px;color:var(--muted);background:#fff;border-radius:12px}
+@media(max-width:800px){.header{flex-wrap:wrap;gap:12px}.search{order:3;flex-basis:100%}.head-actions{margin-right:auto}.hero{grid-template-columns:1fr}.hero-art{display:none}.categories{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:430px){main{padding:16px 12px}.products{gap:9px}.photo{height:125px;font-size:55px}.details{padding:10px}.details h3{font-size:13px}.price{font-size:16px}.top{justify-content:center}.hero{padding:25px 20px}}
+
+.account-panel{margin-top:32px;background:#fff;border:1px solid var(--line);border-radius:15px;padding:20px}.account-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}.account-box{border:1px solid var(--line);border-radius:12px;padding:16px}.account-box h3{margin-top:0}.account-box label{display:grid;gap:6px;margin:10px 0;font-size:13px;font-weight:bold}.account-box input,.account-box select{width:100%;border:1px solid #d7e0e9;border-radius:8px;padding:11px;font:inherit}.status{display:inline-block;padding:4px 9px;border-radius:20px;background:#fff3d8;color:#825600;font-size:12px}.seller-products{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.seller-item{border:1px solid var(--line);border-radius:10px;padding:12px;background:#fff}.seller-item img{width:100%;height:130px;object-fit:cover;border-radius:8px}.seller-item button{margin:5px 4px 0 0}.real-section{margin-top:28px}.real-section .section-head{margin-top:0}
+@media(max-width:700px){.account-grid{grid-template-columns:1fr}.seller-products{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="top"><span>🌍 WORLD SHOP — تسوّق العالم في مكان واحد</span><span>خدمة الزبناء | المغرب 🇲🇦</span></div>
+<header class="header">
+  <a class="logo" href="#home">WORLD <span>SHOP</span></a>
+  <form class="search" id="searchForm"><input id="searchInput" placeholder="ابحث عن هاتف، حاسوب، ملابس..." aria-label="ابحث عن منتج"><button>بحث</button></form>
+  <div class="head-actions"><a href="#account">حسابي</a><a class="cart" href="#cart">🛒 السلة (<span id="count">0</span>)</a></div>
+</header>
+<nav class="nav"><a href="#all">جميع المنتجات</a><a href="#electronics">الإلكترونيات</a><a href="#fashion">الأزياء</a><a href="#homegoods">المنزل</a><a href="#sports">الرياضة</a><a href="#offers">العروض</a><a href="#seller">صوّر وبِع أو بدّل</a><a href="#nearby">منتجات قريبة</a><a href="#seller">افتح متجرك</a></nav>
+<main id="home">
+<section class="hero"><div><h1>كل ما تبحث عنه، في مكان واحد.</h1><p>اكتشف منتجات متنوعة من متاجر متعددة. قارن الخيارات، اختر ما يناسبك، وتسوق بسهولة.</p><a class="cta" href="#all">اكتشف المنتجات ←</a></div><div class="hero-art">🛍️</div></section>
+<div class="section-head"><h2>تسوق حسب الفئة</h2><small>اختر القسم الذي يناسبك</small></div>
+<section class="categories"><a class="cat" href="#electronics"><b>📱</b>الإلكترونيات</a><a class="cat" href="#fashion"><b>👟</b>الأزياء</a><a class="cat" href="#homegoods"><b>🏠</b>المنزل</a><a class="cat" href="#sports"><b>⚽</b>الرياضة</a><a class="cat" href="#all"><b>🎮</b>الألعاب</a><a class="cat" href="#all"><b>📚</b>الكتب</a></section>
+<div class="section-head" id="all"><h2>منتجات مقترحة</h2><small>نماذج تجريبية للعرض</small></div>
+<section class="products" id="products">
+<article class="product" data-name="سماعات لاسلكية بلوتوث إلكترونيات"><div class="photo">🎧</div><div class="details"><h3>سماعات لاسلكية</h3><div class="price">249 د.م.</div><div class="rating">★★★★★ <span style="color:#7b8794">(تقييم تجريبي)</span></div><button class="add">أضف إلى السلة</button></div></article>
+<article class="product" data-name="ساعة ذكية إلكترونيات"><div class="photo">⌚</div><div class="details"><h3>ساعة ذكية</h3><div class="price">399 د.م.</div><div class="rating">★★★★☆ <span style="color:#7b8794">(تقييم تجريبي)</span></div><button class="add">أضف إلى السلة</button></div></article>
+<article class="product" data-name="حقيبة ظهر أزياء"><div class="photo">🎒</div><div class="details"><h3>حقيبة ظهر يومية</h3><div class="price">179 د.م.</div><div class="rating">★★★★★ <span style="color:#7b8794">(تقييم تجريبي)</span></div><button class="add">أضف إلى السلة</button></div></article>
+<article class="product" data-name="مصباح مكتب المنزل"><div class="photo">💡</div><div class="details"><h3>مصباح مكتب</h3><div class="price">129 د.م.</div><div class="rating">★★★★☆ <span style="color:#7b8794">(تقييم تجريبي)</span></div><button class="add">أضف إلى السلة</button></div></article>
+<article class="product" data-name="كرة قدم رياضة"><div class="photo">⚽</div><div class="details"><h3>كرة قدم للتدريب</h3><div class="price">159 د.م.</div><div class="rating">★★★★☆ <span style="color:#7b8794">(تقييم تجريبي)</span></div><button class="add">أضف إلى السلة</button></div></article>
+<article class="product" data-name="لوحة مفاتيح حاسوب إلكترونيات"><div class="photo">⌨️</div><div class="details"><h3>لوحة مفاتيح للحاسوب</h3><div class="price">219 د.م.</div><div class="rating">★★★★★ <span style="color:#7b8794">(تقييم تجريبي)</span></div><button class="add">أضف إلى السلة</button></div></article>
+<article class="product" data-name="حذاء رياضي أزياء رياضة"><div class="photo">👟</div><div class="details"><h3>حذاء رياضي</h3><div class="price">329 د.م.</div><div class="rating">★★★★☆ <span style="color:#7b8794">(تقييم تجريبي)</span></div><button class="add">أضف إلى السلة</button></div></article>
+<article class="product" data-name="كتاب تعلم البرمجة كتب"><div class="photo">📘</div><div class="details"><h3>كتاب تعلم البرمجة</h3><div class="price">89 د.م.</div><div class="rating">★★★★★ <span style="color:#7b8794">(تقييم تجريبي)</span></div><button class="add">أضف إلى السلة</button></div></article>
+</section>
+<div class="empty" id="empty">لا توجد منتجات تطابق بحثك. جرّب كلمة أخرى.</div>
+
+<section id="account" class="account-panel">
+  <div class="section-head"><h2>🏪 حسابات البائعين والتجار</h2><small>ابدأ بإنشاء ملف متجرك</small></div>
+  <div class="account-grid">
+    <form id="sellerRegister" class="account-box">
+      <h3>إنشاء ملف بائع</h3>
+      <label>اسم صاحب المتجر<input id="sellerName" required maxlength="60" placeholder="اسم البائع"></label>
+      <label>اسم المتجر<input id="shopName" required maxlength="70" placeholder="مثلاً: متجر مكناس"></label>
+      <label>البريد الإلكتروني<input id="sellerEmail" type="email" required placeholder="name@example.com"></label>
+      <label>المدينة<select id="sellerCity" required><option value="">اختر المدينة</option><option>مكناس</option><option>فاس</option><option>الرباط</option><option>الدار البيضاء</option><option>مراكش</option><option>طنجة</option><option>مدينة أخرى</option></select></label>
+      <button class="primary-btn" type="submit">إنشاء ملف البائع</button>
+      <p class="hint">هذه نسخة تجريبية تحفظ الملف على هذا الجهاز فقط؛ لا تنشئ حساباً عاماً على الإنترنت.</p>
+    </form>
+    <div class="account-box">
+      <h3>ملف البائع الحالي</h3><div id="sellerStatus"><p>لم يتم إنشاء ملف بائع على هذا الجهاز بعد.</p></div>
+      <button id="clearSeller" class="secondary-btn" type="button">تسجيل الخروج من هذا الجهاز</button>
+    </div>
+  </div>
+</section>
+<section class="real-section" id="realProducts">
+  <div class="section-head"><h2>🛍️ منتجات البائعين المسجلة</h2><small>تظهر هنا الإعلانات المقبولة فقط</small></div>
+  <section class="products" id="approvedListings"></section>
+  <div class="empty" id="approvedEmpty">لا توجد منتجات مقبولة بعد. أنشئ ملف بائع وأضف منتجاً حقيقياً.</div>
+</section>
+<section id="seller" class="seller-panel">
+  <div class="section-head"><h2>📸 صوّر منتجك واعرضه</h2><small>بيع أو تبادل بسهولة</small></div>
+  <div class="seller-grid">
+    <div class="upload-card">
+      <label class="upload-zone" for="itemPhoto"><span class="upload-icon">📷</span><strong>اختر صورة المنتج</strong><small>JPG أو PNG — صورة واضحة للمنتج</small><input id="itemPhoto" type="file" accept="image/*"></label>
+      <img id="photoPreview" alt="معاينة صورة المنتج" hidden>
+      <button class="secondary-btn" id="suggestBtn" type="button">✨ اقترح وصفاً وسعراً (تجريبي)</button>
+      <p class="hint">في هذه النسخة، الاقتراح تجريبي وليس تعرّفاً حقيقياً بالذكاء الاصطناعي.</p>
+    </div>
+    <form id="listingForm" class="listing-form">
+      <label>اسم المنتج<input id="itemName" required placeholder="مثلاً: هاتف مستعمل"></label>
+      <label>وصف المنتج<textarea id="itemDescription" rows="3" placeholder="اكتب حالة المنتج ومميزاته"></textarea></label>
+      <div class="form-row"><label>السعر (درهم)<input id="itemPrice" type="number" min="0" step="1" placeholder="مثلاً 500"></label><label>المدينة<input id="itemCity" required placeholder="مثلاً مكناس"></label></div>
+      <label>طريقة العرض<select id="itemMode"><option value="بيع">للبيع</option><option value="تبادل">للتبادل</option><option value="بيع أو تبادل">للبيع أو التبادل</option></select></label>
+      <label>ما الذي تقبل مبادلته؟<input id="tradeFor" placeholder="مثلاً: هاتف آخر أو حاسوب"></label>
+      <button class="primary-btn" type="submit">إرسال المنتج للمراجعة</button>
+      <p class="hint">يُحفظ الإعلان في هذا المتصفح بحالة «بانتظار المراجعة». لا يصبح منشوراً عاماً إلا بعد ربط قاعدة بيانات وخدمة مراجعة حقيقية.</p>
+    </form>
+  </div>
+</section>
+<section id="nearby">
+  <div class="section-head"><h2>📍 منتجات معروضة في منطقتك</h2><small>حسب المدينة التي يحددها البائع</small></div>
+  <div class="filter-line"><label for="cityFilter">اعرض منتجات مدينة:</label><input id="cityFilter" placeholder="اكتب اسم المدينة"><button class="secondary-btn" id="cityFilterBtn" type="button">تصفية</button><button class="secondary-btn" id="showAllBtn" type="button">عرض الكل</button></div>
+  <section class="products" id="localListings"></section>
+  <div class="empty" id="localEmpty">لا توجد إعلانات في هذه المدينة حالياً.</div>
+</section>
+<style>
+.seller-panel{margin-top:34px}.seller-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:18px}.upload-card,.listing-form{background:#fff;border:1px solid var(--line);border-radius:15px;padding:18px}.upload-zone{min-height:190px;border:2px dashed #b8cbe0;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;cursor:pointer;color:var(--navy);text-align:center}.upload-zone input{max-width:220px;font-size:12px}.upload-icon{font-size:45px}.upload-zone small,.hint{font-size:12px;color:var(--muted);line-height:1.7}.upload-card img{display:block;width:100%;max-height:230px;object-fit:contain;margin:12px 0;border-radius:10px;background:#f4f7fb}.listing-form{display:grid;gap:12px}.listing-form label{display:grid;gap:6px;font-size:13px;font-weight:bold}.listing-form input,.listing-form textarea,.listing-form select,.filter-line input{width:100%;border:1px solid #d7e0e9;border-radius:8px;padding:11px;font:inherit;background:#fff}.form-row{display:grid;grid-template-columns:1fr 1fr;gap:10px}.primary-btn,.secondary-btn{border:0;border-radius:8px;padding:11px 14px;cursor:pointer;font-weight:bold}.primary-btn{background:var(--blue);color:#fff}.secondary-btn{background:#eaf2fa;color:var(--navy);margin-top:10px}.filter-line{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:14px}.filter-line input{max-width:220px}.local-card{background:#fff;border:1px solid var(--line);border-radius:13px;overflow:hidden}.local-card .photo{height:145px}.local-card .details p{font-size:12px;color:var(--muted);line-height:1.6}.tag{display:inline-block;background:#edf5fc;color:#175d96;padding:4px 8px;border-radius:20px;font-size:11px;margin:5px 0}
+@media(max-width:700px){.seller-grid{grid-template-columns:1fr}.form-row{grid-template-columns:1fr}.filter-line{align-items:stretch}.filter-line label{width:100%}}
+</style>
+
+<div class="notice">تنبيه مهم: المنتجات الثمانية في الأعلى أمثلة تصميم وليست عروضاً حقيقية. يمكنك تسجيل ملف بائع وإضافة منتجات حقيقية في هذه النسخة التجريبية، لكن البيانات محفوظة على هذا الجهاز فقط ولا يراها زوار آخرون. النشر العام يتطلب ربط خادم وقاعدة بيانات وتسجيل دخول آمن.</div>
+</main>
+<footer class="footer"><strong>WORLD SHOP</strong><p>تسوّق العالم في مكان واحد. منصة مغربية طموحة للتسوق من متاجر متعددة.</p><p>© 2026 WORLD SHOP — نموذج تجريبي لإدارة البائعين والمنتجات</p></footer>
+<script>
+let cart=0;document.querySelectorAll('.add').forEach(button=>button.addEventListener('click',()=>{cart++;document.getElementById('count').textContent=cart;button.textContent='تمت الإضافة ✓';setTimeout(()=>button.textContent='أضف إلى السلة',900)}));
+const input=document.getElementById('searchInput');function filter(){const q=input.value.trim().toLowerCase();let visible=0;document.querySelectorAll('.product').forEach(card=>{const match=card.dataset.name.toLowerCase().includes(q);card.style.display=match?'':'none';if(match)visible++});document.getElementById('empty').style.display=visible?'none':'block'}document.getElementById('searchForm').addEventListener('submit',e=>{e.preventDefault();filter()});input.addEventListener('input',filter);
+
+photoInput.addEventListener('change',()=>{const file=photoInput.files[0];if(!file)return;if(!file.type.startsWith('image/')){alert('يرجى اختيار صورة.');return}preview.src=URL.createObjectURL(file);preview.hidden=false;});
+const STORAGE_KEY='worldshop_demo_v2';
+let appData={seller:null,listings:[]};
+try{const saved=JSON.parse(localStorage.getItem(STORAGE_KEY)||'null');if(saved&&Array.isArray(saved.listings))appData=saved;}catch(e){}
+function saveData(){localStorage.setItem(STORAGE_KEY,JSON.stringify(appData));}
+function safeText(v){return String(v??'');}
+function renderSeller(){const box=document.getElementById('sellerStatus');if(!appData.seller){box.innerHTML='<p>لم يتم إنشاء ملف بائع على هذا الجهاز بعد.</p>';return}box.replaceChildren();const h=document.createElement('h3');h.textContent=appData.seller.shop;const p=document.createElement('p');p.textContent='البائع: '+appData.seller.name+' — '+appData.seller.city;const email=document.createElement('p');email.textContent=appData.seller.email;const tag=document.createElement('span');tag.className='status';tag.textContent='ملف بائع تجريبي نشط على هذا الجهاز';box.append(h,p,email,tag);}
+document.getElementById('sellerRegister').addEventListener('submit',e=>{e.preventDefault();appData.seller={name:document.getElementById('sellerName').value.trim(),shop:document.getElementById('shopName').value.trim(),email:document.getElementById('sellerEmail').value.trim(),city:document.getElementById('sellerCity').value};saveData();renderSeller();alert('تم إنشاء ملف البائع على هذا الجهاز. يمكنك الآن إضافة منتج.');});
+document.getElementById('clearSeller').addEventListener('click',()=>{appData.seller=null;saveData();renderSeller();alert('تم إغلاق ملف البائع على هذا الجهاز.');});
+photoInput.addEventListener('change',()=>{const file=photoInput.files[0];if(!file)return;if(!file.type.startsWith('image/')){alert('يرجى اختيار صورة.');return}const reader=new FileReader();reader.onload=()=>{preview.src=reader.result;preview.hidden=false};reader.readAsDataURL(file);});
+document.getElementById('suggestBtn').addEventListener('click',()=>{const file=photoInput.files[0];if(!file){alert('اختر صورة أولاً.');return}alert('يمكنك كتابة وصف المنتج وسعره يدوياً. اقتراح الذكاء الاصطناعي الحقيقي سيضاف بعد ربط خدمة AI آمنة.');});
+const listingForm=document.getElementById('listingForm');
+listingForm.addEventListener('submit',e=>{e.preventDefault();if(!appData.seller){alert('أنشئ ملف بائع أولاً من قسم حسابات البائعين.');document.getElementById('account').scrollIntoView({behavior:'smooth'});return}const name=document.getElementById('itemName').value.trim(),city=document.getElementById('itemCity').value.trim(),file=photoInput.files[0];if(!name||!city){alert('أدخل اسم المنتج والمدينة.');return}if(!file){alert('أضف صورة حقيقية للمنتج قبل إرساله.');return}if(file.size>1200000){alert('حجم الصورة كبير. اختر صورة أقل من 1.2 ميغابايت في هذه النسخة.');return}const reader=new FileReader();reader.onload=()=>{const item={id:'WS-'+Date.now(),name,city,description:document.getElementById('itemDescription').value.trim(),price:document.getElementById('itemPrice').value,mode:document.getElementById('itemMode').value,tradeFor:document.getElementById('tradeFor').value.trim(),image:reader.result,seller:appData.seller.shop,sellerName:appData.seller.name,status:'pending'};appData.listings.unshift(item);try{saveData()}catch(err){alert('تعذر حفظ الصورة؛ جرّب صورة أصغر.');return}renderAll();listingForm.reset();preview.hidden=true;preview.removeAttribute('src');alert('تم إرسال المنتج للمراجعة على هذا الجهاز. لن يظهر للزوار كمنتج منشور حتى تتم الموافقة عليه.');};reader.readAsDataURL(file);});
+function makeCard(x,withStatus=false){const card=document.createElement('article');card.className='local-card';const photo=document.createElement('div');photo.className='photo';const img=document.createElement('img');img.src=x.image;img.alt=x.name;img.style='width:100%;height:100%;object-fit:cover';photo.appendChild(img);const details=document.createElement('div');details.className='details';const h=document.createElement('h3');h.textContent=x.name;const tag=document.createElement('span');tag.className='tag';tag.textContent=x.mode;const p=document.createElement('p');p.textContent=x.description||'لا يوجد وصف.';const loc=document.createElement('p');loc.textContent='📍 '+x.city+' — متجر '+x.seller;const price=document.createElement('div');price.className='price';price.textContent=x.price?x.price+' د.م.':(x.mode==='تبادل'?'للتبادل':'السعر قابل للتفاوض');details.append(h,tag,p,loc,price);if(x.tradeFor){const t=document.createElement('p');t.textContent='يقبل التبادل بـ: '+x.tradeFor;details.appendChild(t)}if(withStatus){const st=document.createElement('p');st.className='status';st.textContent=x.status==='pending'?'بانتظار المراجعة':x.status==='approved'?'مقبول':'مرفوض';details.appendChild(st);if(x.status==='pending'){const ok=document.createElement('button');ok.className='secondary-btn';ok.textContent='موافقة تجريبية';ok.onclick=()=>{x.status='approved';saveData();renderAll()};const no=document.createElement('button');no.className='secondary-btn';no.textContent='رفض تجريبي';no.onclick=()=>{x.status='rejected';saveData();renderAll()};details.append(ok,no)}}card.append(photo,details);return card;}
+function renderAll(city=''){const approved=document.getElementById('approvedListings');approved.replaceChildren();const publicItems=appData.listings.filter(x=>x.status==='approved');publicItems.forEach(x=>approved.appendChild(makeCard(x)));document.getElementById('approvedEmpty').style.display=publicItems.length?'none':'block';const local=document.getElementById('localListings');local.replaceChildren();const shown=appData.listings.filter(x=>x.status==='approved'&&(!city||x.city.toLowerCase().includes(city.toLowerCase())));shown.forEach(x=>local.appendChild(makeCard(x)));document.getElementById('localEmpty').style.display=shown.length?'none':'block';const mine=document.getElementById('sellerDashboard');if(mine){mine.replaceChildren();appData.listings.forEach(x=>mine.appendChild(makeCard(x,true)));}}
+renderSeller();renderAll();
+// The review panel is a local demonstration only; it is not a secure admin console.
+const dash=document.createElement('section');dash.className='account-panel';dash.innerHTML='<div class="section-head"><h2>🧾 متابعة إعلانات هذا الجهاز</h2><small>عرض تجريبي للمراجعة</small></div><div id="sellerDashboard" class="seller-products"></div><p class="hint">أزرار الموافقة والرفض هنا للتجربة المحلية فقط؛ يجب أن تكون صلاحيات المراجعة الحقيقية محمية على الخادم.</p>';document.getElementById('nearby').before(dash);
+renderAll();
+document.getElementById('cityFilterBtn').addEventListener('click',()=>renderAll(document.getElementById('cityFilter').value.trim()));document.getElementById('showAllBtn').addEventListener('click',()=>{document.getElementById('cityFilter').value='';renderAll()});
+
+</script>
+</body></html>
